@@ -1,0 +1,21 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+
+.block {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.card-block {
+  display: flex;
+  align-items: center;
+}

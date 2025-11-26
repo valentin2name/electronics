@@ -1,0 +1,17 @@
+.navbar {
+  position: absolute;
+  width: 300px;
+  height: 100%;
+  opacity: 0.9;
+  background: rgb(238, 229, 229);
+  box-shadow: 3px 3px 3px 3px;
+  padding: 10px;
+}
+
+.navbar div {
+  padding: 20px;
+}
+
+.navbar div:hover, .active {
+  background: rgb(29, 177, 169);
+}

@@ -1,0 +1,132 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "brand": "Samsung",
+      "model": "galaxy s20",
+      "price": 250,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxN5skZmUdnOSRsS9ZZx7NDYCxqL_YS8F3KQ&s",
+      "category": "phone",
+      "rating": 4.7
+    },
+    {
+      "id": 2,
+      "brand": "Apple",
+      "model": "mini 12",
+      "price": 270,
+      "img": "https://niceapplespb.ru/wp-content/uploads/2022/03/12miniblack.jpg",
+      "category": "phone",
+      "rating": 4.9
+    },
+    {
+      "id": 3,
+      "brand": "Asus",
+      "model": "ROG Strix",
+      "price": 170,
+      "img": "https://www.art-active24.ru/images/upload/igrovoj-noutbuk-asus-rog-strix-standart1.jpg",
+      "category": "laptop",
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "brand": "Huawei",
+      "model": "mx-9i",
+      "price": 220,
+      "img": "https://resizer.mail.ru/p/30844eea-5b60-587b-9584-97dd0cbb45a8/AQAKKun3QyRlGJ5pGbVNv60SZYrg10psX5paaph8nsM1wLayGbRs7fCktHHKQHD_vGAVKiJKSa-eQsnP7tc0-zSPT5g.png",
+      "category": "monitor",
+      "rating": 4.9
+    },
+    {
+      "id": 5,
+      "brand": "Asus",
+      "model": "VIVO Book",
+      "price": 170,
+      "img": "https://static.insales-cdn.com/r/USAHIMdM2OA/rs:fit:1000:0:1/plain/images/products/1/3702/735579766/2023-08-08_15-12-11.png@png",
+      "category": "laptop",
+      "rating": 4.9
+    },
+    {
+      "id": 6,
+      "brand": "Apple",
+      "model": "17 Pro",
+      "price": 430,
+      "img": "https://applestore72.ru/upload/iblock/020/8j6mhy70hlpf7wmagwxg1tf22jsaveic.jpg",
+      "category": "phone",
+      "rating": 4.9
+    },
+    {
+      "id": 7,
+      "brand": "LG",
+      "model": "rec-s7",
+      "price": 190,
+      "img": "https://www.lg.com/ru/lg-magazine/images/2024/kak-vybrat-monitor-dlya-kompyutera/kak-vybrat-monitor-dlya-kompyutera-960.jpeg",
+      "category": "monitor",
+      "rating": 4.9
+    },
+    {
+      "id": 8,
+      "brand": "Huawei",
+      "model": "D 16",
+      "price": 170,
+      "img": "https://s3.e2e4.ru/imgproxy/3356086",
+      "category": "laptop",
+      "rating": 4.9
+    },
+    {
+      "id": 9,
+      "brand": "Samsung",
+      "model": "s25 Ultra",
+      "price": 360,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTGuWLYEU-zxz9hRT6sb-5rZqRbVI5-_dRQGA&s",
+      "category": "phone",
+      "rating": 4.9
+    },
+    {
+      "id": 10,
+      "brand": "Asus",
+      "model": "X540-SA",
+      "price": 240,
+      "img": "https://techline24.ru/wa-data/public/shop/products/00/webp/32/42/4232/images/10696/10696.970.webp",
+      "category": "laptop",
+      "rating": 4.9
+    },
+    {
+      "id": 11,
+      "brand": "Apple",
+      "model": "15",
+      "price": 250,
+      "img": "https://applestore72.ru/upload/iblock/10d/3rjihcu20u9g8sls4agdicun26fmp20r.jpg",
+      "category": "phone",
+      "rating": 4.7
+    },
+    {
+      "id": 12,
+      "brand": "SUNWIND",
+      "model": "imc 19",
+      "price": 190,
+      "img": "https://i2hard.ru/upload/resize_cache/iblock/48c/767_542_2/yx4hb64ypk4xxz723avbu43hqj9f0btb.JPG",
+      "category": "monitor",
+      "rating": 4.9
+    }
+  ],
+  "favoritesProducts": [
+    {
+      "id": 5,
+      "brand": "Asus",
+      "model": "VIVO Book",
+      "price": 170,
+      "img": "https://static.insales-cdn.com/r/USAHIMdM2OA/rs:fit:1000:0:1/plain/images/products/1/3702/735579766/2023-08-08_15-12-11.png@png",
+      "category": "laptop",
+      "rating": 4.9
+    },
+    {
+      "id": 2,
+      "brand": "Apple",
+      "model": "mini 12",
+      "price": 270,
+      "img": "https://niceapplespb.ru/wp-content/uploads/2022/03/12miniblack.jpg",
+      "category": "phone",
+      "rating": 4.9
+    }
+  ]
+}
